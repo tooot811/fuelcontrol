@@ -15,27 +15,27 @@ Projeto FuelControl – Controle de Combustível
 •	Os dados ficam armazenados no próprio celular.
 
 3. Principais funções
-1. Tela inicial
+. Tela inicial
 •	Mostrar o total gasto com combustível.
 •	Mostrar a quantidade de litros abastecidos.
 •	Mostrar o número de abastecimentos.
 •	Mostrar o consumo médio do veículo.
-2. Registrar abastecimento
+. Registrar abastecimento
 •	Informar a quantidade de litros.
 •	Informar o preço por litro.
 •	Informar o nome do posto.
 •	Informar a data do abastecimento.
 •	Informar a quilometragem do veículo.
 •	Calcular automaticamente o valor total.
-3. Histórico de abastecimentos
+. Histórico de abastecimentos
 •	Mostrar todos os abastecimentos registrados.
 •	Exibir data, litros e valor gasto.
 •	Permitir excluir registros.
-4. Controle de consumo
+. Controle de consumo
 •	Calcular a média de quilômetros por litro (km/L).
 •	Acompanhar o consumo do veículo.
 •	Ajudar a entender os gastos com combustível.
-5. Cadastro do veículo
+. Cadastro do veículo
 •	Informar o nome ou modelo do veículo.
 •	Editar as informações cadastradas.
 
